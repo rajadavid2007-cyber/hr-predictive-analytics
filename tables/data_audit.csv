@@ -1,0 +1,14 @@
+check,value,action
+Rows × Columns,1470 × 35,Source: calibrated_synthetic_twin_from_w2_ibm_stats (SHA-256: 98c585f883624e1e)
+Target Attrition=Yes count (%),237 (16.12%),Imbalanced binary target (~5.2:1 Stay:Leave)
+Missing values / Duplicates,0 nulls / 0 dups,Verified zero missingness
+Constant zero-variance columns,"EmployeeCount, Over18, StandardHours",Dropped (SD = 0; uninformative)
+Identifier column,EmployeeNumber,Dropped (prevents spurious ID memorization)
+Unrelated uniform 'rate' columns,"DailyRate, HourlyRate, MonthlyRate","Dropped (|ρ|≤0.05 vs MonthlyIncome, noise risk)"
+Rule: YearsAtCompany > TotalWorkingYears,0,Pass
+Rule: YearsInCurrentRole > YearsAtCompany,0,Pass
+Rule: YearsSinceLastPromotion > YearsAtCompany,0,Pass
+Rule: YearsWithCurrManager > YearsAtCompany,0,Pass
+Rule: TotalWorkingYears > Age - 14,0,Pass
+Rule: Age < 18 or MonthlyIncome <= 0,0,Pass
+Rule: Ambiguous: NumCompaniesWorked==0 & TWY>YAC,82,Flagged for audit (retained)

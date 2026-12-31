@@ -1,0 +1,10 @@
+attribute,group,n,actual_attr_pct,flag_rate_pct,disparate_impact,tpr_recall,fpr,note
+Gender,Female,108,17.6,38.9,0.813,0.947,0.27,Within 4/5ths band
+Gender,Male,186,15.1,47.8,1.0,0.893,0.405,Reference
+AgeBand,18-29,47,25.5,66.0,1.112,0.917,0.571,Within 4/5ths band
+AgeBand,30-39,118,22.9,59.3,1.0,0.926,0.495,Reference
+AgeBand,40-49,89,7.9,30.3,0.511,0.857,0.256,Check (<0.80 or >1.25)
+AgeBand,50-60,40,2.5,7.5,0.126,1.0,0.051,Check (<0.80 or >1.25)
+MaritalStatus,Divorced,52,9.6,38.5,0.924,1.0,0.319,Within 4/5ths band
+MaritalStatus,Married,149,16.1,41.6,1.0,0.917,0.32,Reference
+MaritalStatus,Single,93,19.4,52.7,1.266,0.889,0.44,Check (<0.80 or >1.25)

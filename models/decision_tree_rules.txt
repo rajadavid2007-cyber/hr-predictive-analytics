@@ -1,0 +1,22 @@
+|--- MonthlyIncome <= 3958.50
+|   |--- SatisfactionIndex <= 2.88
+|   |   |--- OverTime_Yes <= 0.50
+|   |   |   |--- class: 1
+|   |   |--- OverTime_Yes >  0.50
+|   |   |   |--- class: 1
+|   |--- SatisfactionIndex >  2.88
+|   |   |--- DistanceFromHome <= 11.50
+|   |   |   |--- class: 0
+|   |   |--- DistanceFromHome >  11.50
+|   |   |   |--- class: 1
+|--- MonthlyIncome >  3958.50
+|   |--- OverTime_Yes <= 0.50
+|   |   |--- PromoStagnation <= 0.63
+|   |   |   |--- class: 0
+|   |   |--- PromoStagnation >  0.63
+|   |   |   |--- class: 1
+|   |--- OverTime_Yes >  0.50
+|   |   |--- Age <= 38.50
+|   |   |   |--- class: 1
+|   |   |--- Age >  38.50
+|   |   |   |--- class: 0

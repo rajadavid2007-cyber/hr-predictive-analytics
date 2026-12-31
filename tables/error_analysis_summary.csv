@@ -1,0 +1,5 @@
+quadrant,n,mean_prob,ot_pct,avg_job_lvl,avg_sat_idx,avg_income,avg_dist
+FN (Missed Leaver),4,0.079,50.0,1.5,3.06,3210.0,8.5
+FP (Supportive Check),88,0.271,46.6,1.62,2.59,4711.0,11.2
+TN (Correct Stay),159,0.043,17.0,2.52,2.9,8249.0,7.4
+TP (Caught Leaver),43,0.385,51.2,1.53,2.43,4396.0,12.0

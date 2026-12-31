@@ -1,0 +1,5 @@
+feature_set,model,cv_roc_auc,cv_pr_auc,test_roc_auc,test_pr_auc
+WITH PercentSalaryHike (LEAKY!),LogisticRegression,0.9995,0.9976,0.9998,0.9989
+WITH PercentSalaryHike (LEAKY!),RandomForest,1.0,1.0,1.0,1.0
+WITHOUT PercentSalaryHike (Honest),LogisticRegression,0.5207,0.1831,0.5109,0.1552
+WITHOUT PercentSalaryHike (Honest),RandomForest,0.4932,0.1662,0.6072,0.1848

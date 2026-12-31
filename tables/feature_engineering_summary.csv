@@ -1,0 +1,11 @@
+feature,formula,rationale,mean_leave,mean_stay
+OT_x_FreqTravel,Interaction: OverTime × Frequent Travel,Compounding burnout/travel exit risk,0.131,0.036
+NoStock_Junior,Flag: StockOptionLevel==0 & JobLevel<=2,Retention-equity gap in junior tiers,0.477,0.282
+SatisfactionIndex,Mean of Job/Env/WLB/Involvement (1–4),Composite engagement early-warning dial,2.516,2.778
+TenureRatio,YearsAtCompany / (TotalWorkingYears + 1),Internal loyalty vs. job-hopping share,0.459,0.513
+ManagerStability,YearsWithCurrManager / (YearsAtCompany + 1),Relationship continuity buffer,0.37,0.464
+PromoStagnation,YearsSinceLastPromotion / (YearsAtCompany + 1),Relative waiting time for advancement,0.262,0.236
+LogMonthlyIncome,log(1 + MonthlyIncome),Reduces right skew (1.37 -> ~0.3),8.187,8.61
+IncomeToLevelRatio,Income / TRAIN JobLevel median,Pay competitiveness (leakage-safe),0.991,0.996
+LongCommute_flag,DistanceFromHome > 10 km,Threshold from Week 2 commute spike,0.414,0.29
+RoleIsSalesRep,Binary flag: Sales Representative,Captures highest-risk role directly,0.097,0.049

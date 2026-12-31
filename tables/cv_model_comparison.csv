@@ -1,0 +1,8 @@
+model,cv_roc_auc_mean,cv_roc_auc_sd,cv_pr_auc_mean,cv_f1_mean,cv_brier_mean,best_params
+LogisticRegression,0.8368,0.0394,0.5088,0.3074,0.1047,"{""C"": 0.05, ""class_weight"": null}"
+SVM_RBF,0.8178,0.0428,0.4793,0.4838,0.108,"{""C"": 0.5, ""class_weight"": ""balanced""}"
+HistGradientBoosting,0.8127,0.0517,0.4627,0.1748,0.1115,"{""l2_regularization"": 5.0, ""learning_rate"": 0.03, ""max_leaf_nodes"": 7}"
+RandomForest,0.8059,0.0515,0.4772,0.1339,0.1117,"{""class_weight"": null, ""max_depth"": 12, ""min_samples_leaf"": 5}"
+ExtraTrees,0.7975,0.0369,0.457,0.1115,0.1136,"{""max_depth"": null, ""min_samples_leaf"": 5}"
+DecisionTree,0.7537,0.0634,0.371,0.4417,0.1921,"{""class_weight"": ""balanced"", ""max_depth"": 5, ""min_samples_leaf"": 15}"
+Dummy_Stratified,0.5211,0.0457,0.1738,0.1918,0.2508,strategy=stratified
